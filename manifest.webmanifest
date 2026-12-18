@@ -1,0 +1,15 @@
+{
+  "name": "수능 영단어 암기",
+  "short_name": "수능영단어",
+  "description": "평가원 기준 2,200단어 암기 · 발음 · 예문 · 평가 · 시간표",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1f5fd6",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}

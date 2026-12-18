@@ -3,6 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#1f5fd6">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="수능영단어">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <title>수능 영단어 암기</title>
 <meta name="description" content="수능 영어 단어 2,200개를 20개씩 세트로 외우는 학습 앱. 단어 발음 듣기, 예문과 해석, 모르는 단어 따로 저장, 세트마다 뜻 고르기와 예문 빈칸 채우기 평가를 본다. 하루 시간표와 망각곡선 복습 일정을 자동으로 짜 준다. 단어장, 플래시카드, 어휘 퀴즈, 파란색 OMR 답안지 느낌의 화면.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -500,5 +507,6 @@ async function connect(){
 hot?.ready?hot.ready(boot):boot(hot?.data??{});
 }
 </script>
+<script>if("serviceWorker" in navigator&&location.protocol==="https:")navigator.serviceWorker.register("sw.js").catch(()=>{})</script>
 </body>
 </html>
